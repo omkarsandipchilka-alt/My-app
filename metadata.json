@@ -1,0 +1,6 @@
+{
+  "name": "Akshu",
+  "description": "Offline-first personal AI voice assistant and device controller with Room persistence, background tasks, and smart device automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

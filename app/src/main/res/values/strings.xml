@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Akshu</string>
+
+    <!-- Navigation -->
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_routines">Routines</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Assistant Screen -->
+    <string name="akshu_tagline">Personal AI &amp; Device Controller</string>
+    <string name="status_online">ONLINE · GEMINI</string>
+    <string name="status_offline">OFFLINE · LOCAL</string>
+    <string name="status_listening">LISTENING…</string>
+    <string name="status_thinking">THINKING…</string>
+    <string name="status_speaking">SPEAKING…</string>
+    <string name="status_ready">READY</string>
+    <string name="hint_command_input">Ask Akshu or type a device command…</string>
+    <string name="cd_voice_mic">Toggle voice listening</string>
+    <string name="cd_send_command">Send command</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_akshu_orb">Akshu acoustic assistant orb</string>
+
+    <!-- Foreground Service -->
+    <string name="fgs_channel_name">Akshu Assistant Listener</string>
+    <string name="fgs_channel_desc">Active status while Akshu voice readiness is running in the foreground.</string>
+    <string name="fgs_notification_title">Akshu is ready</string>
+    <string name="fgs_notification_text">Background voice readiness is active. Tap Stop to turn off.</string>
+    <string name="fgs_action_stop">Stop</string>
+
+    <!-- Controls Screen -->
+    <string name="controls_title">Device Controls</string>
+    <string name="controls_subtitle">Instant offline actions using Play-compliant Android APIs</string>
+    <string name="section_hardware">Hardware &amp; Media</string>
+    <string name="section_communication">Quick Actions</string>
+    <string name="section_settings_panels">System Panels</string>
+    <string name="flashlight_label">Flashlight</string>
+    <string name="media_label">Media Playback</string>
+    <string name="cd_media_prev">Previous track</string>
+    <string name="cd_media_play">Play or pause media</string>
+    <string name="cd_media_next">Next track</string>
+
+    <!-- Routines Screen -->
+    <string name="routines_title">Routines &amp; Logs</string>
+    <string name="routines_subtitle">Room-backed offline automation &amp; WorkManager jobs</string>
+    <string name="tab_routines">Routines</string>
+    <string name="tab_logs">History Log</string>
+    <string name="empty_routines_title">No routines yet</string>
+    <string name="empty_routines_desc">Tap + to automate flashlight, volume, timers, or settings commands.</string>
+    <string name="empty_logs_title">Command log is clear</string>
+    <string name="empty_logs_desc">Every offline device action and AI request is recorded locally in Room.</string>
+    <string name="cd_add_routine">Create new routine</string>
+    <string name="cd_run_routine">Run routine</string>
+    <string name="cd_delete_routine">Delete routine</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Voice, offline architecture &amp; release readiness</string>
+    <string name="clear_history_title">Clear local history?</string>
+    <string name="clear_history_body">This removes saved messages and command logs from the on-device Room database. Routines will be kept.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_save">Save</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_run">Run</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Errors & Notices -->
+    <string name="error_mic_denied">Microphone permission is required for voice commands.</string>
+    <string name="error_ai_offline">Device is offline. Prompt queued for WorkManager when back online.</string>
+</resources>
